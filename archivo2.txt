@@ -1,3 +1,0 @@
-Estes es un segundo archivo 
-Con mas datos
-Ya paso el commit inicial
