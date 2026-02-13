@@ -1,1 +1,2 @@
 Prueba de Status
+Ahora la prueba es con Git Diff
